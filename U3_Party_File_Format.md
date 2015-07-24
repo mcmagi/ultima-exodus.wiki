@@ -1,0 +1,71 @@
+# U3 Party File Format
+
+The PARTY.ULT file stores player data for all members of the currently active party.  It is a 274 byte file which consists of a 18 byte header and four 64 byte player sections.
+
+## Header
+
+TBD
+
+## Player Section
+
+Fields annotated with {BCD} indicate the value is a binary coded decimal.
+
+* 0x00-0x09 - party member name (10 characters)
+* 0x10-0x0d - ?
+* 0x0e - mark/card flags
+    * bit 7 - Mark of Kings
+    * bit 6 - Mark of Snake
+    * bit 5 - Mark of Fire
+    * bit 4 - Mark of Force
+    * bit 3 - Card of Death
+    * bit 2 - Card of Sol
+    * bit 1 - Card of Love
+    * bit 0 - Card of Moons
+* 0x0f - torches
+* 0x10 - in party flag (00=false/FF=true)
+* 0x11 - status (check values)
+* 0x12 - strength
+* 0x13 - dexterity
+* 0x14 - intelligence
+* 0x15 - wisdom
+* 0x16 - race (check values)
+* 0x17 - class (check values)
+* 0x18 - gender (check values)
+* 0x19 - mana
+* 0x1a - health (word)
+* 0x1c - max health (word)
+* 0x1e - experience (word)
+* 0x20 - partial food counter (1/100ths of food) {BCD}
+* 0x21 - food (word) {BCD}
+* 0x23 - gold (word)
+* 0x25 - gems
+* 0x26 - keys
+* 0x27 - powder
+* 0x28 - current armor (00-07)
+* 0x29 - qty cloth
+* 0x2a - qty leather
+* 0x2b - qty chain
+* 0x2c - qty plate
+* 0x2d - qty +2 chain
+* 0x2e - qty +2 plate
+* 0x2f - qty exotic armor
+* 0x30 - current weapon (00-0f)
+* 0x31 - qty dagger
+* 0x32 - qty mace
+* 0x33 - qty sling
+* 0x34 - qty axe
+* 0x35 - qty bow
+* 0x36 - qty sword
+* 0x37 - qty 2h sword
+* 0x38 - qty +2 axe
+* 0x39 - qty +2 bow
+* 0x3a - qty +2 sword
+* 0x3b - qty gloves
+* 0x3c - qty +4 axe
+* 0x3d - qty +4 bow
+* 0x3e - qty +4 sword
+* 0x3f - qty exotic weapon
+
+# Execution Info
+
+The PARTY.ULT file is loaded to memory address DS:0x14ba as EXODUS.BIN is executing.
