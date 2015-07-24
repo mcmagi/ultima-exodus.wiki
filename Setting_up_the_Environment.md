@@ -1,7 +1,7 @@
 Setting Up the Environment
 ==========================
 
-The following instructions explain how to set up the [Build Environment] after checking out the source code from the Mercurial repository.
+The following instructions explain how to set up the [[Build Environment]] after checking out the source code from the Mercurial repository.
 
 1. Install Ultima games
     * Create the sub-directory `game` in the project
