@@ -8,7 +8,10 @@ There are three files containing map tiles, two of which have been added by the 
 * SHAPES.ULT - CGA shapes
 * SHAPES.EGA - EGA shapes (U3 Upgrade)
 * SHAPES.VGA - VGA shapes (U3 Upgrade)
-[[img src=u3vga-shapes.png alt=vga-shapes align=right]]
+
+![cga-shapes](https://bitbucket.org/mcmagi/ultima-exodus/wiki/images/u3cga-shapes.png "cga-shapes")
+![ega-shapes](https://bitbucket.org/mcmagi/ultima-exodus/wiki/images/u3ega-shapes.png "ega-shapes")
+![vga-shapes](https://bitbucket.org/mcmagi/ultima-exodus/wiki/images/u3vga-shapes.png "vga-shapes")
 
 There are 80 tiles in the file and each tile is 16x16 pixels.  The only difference between each shapes file is the length of a pixel:
 
@@ -110,7 +113,10 @@ There are three files containing character sets, two of which have been added by
 * CHARSET.ULT - CGA character set
 * CHARSET.EGA - EGA character set (U3 Upgrade)
 * CHARSET.VGA - VGA character set (U3 Upgrade)
-[[img src=u3vga-charset.png alt=vga-charset align=right]]
+
+![cga-charset](https://bitbucket.org/mcmagi/ultima-exodus/wiki/images/u3cga-charset.png "cga-charset")
+![ega-charset](https://bitbucket.org/mcmagi/ultima-exodus/wiki/images/u3ega-charset.png "ega-charset")
+![vga-charset](https://bitbucket.org/mcmagi/ultima-exodus/wiki/images/u3vga-charset.png "vga-charset")
 
 There are 128 tiles in the file and each tile is 8x8 pixels.  Otherwise, the byte organization is largely the same as the map shapes files. (see above)
 
@@ -148,7 +154,10 @@ There are three files containing moon icons, all of which have been added by the
 * MOONS.ULT - CGA moon icons (U3 Upgrade)
 * MOONS.EGA - EGA moon icons (U3 Upgrade)
 * MOONS.VGA - VGA moon icons (U3 Upgrade)
-[[img src=u3vga-moons.png alt=vga-moons align=right]]
+
+![cga-moons](https://bitbucket.org/mcmagi/ultima-exodus/wiki/images/u3cga-moons.png "cga-moons")
+![ega-moons](https://bitbucket.org/mcmagi/ultima-exodus/wiki/images/u3ega-moons.png "ega-moons")
+![vga-moons](https://bitbucket.org/mcmagi/ultima-exodus/wiki/images/u3vga-moons.png "vga-moons")
 
 There are 8 tiles in the file and each tile is 8x8 pixels.  Otherwise, the byte organization is exactly the same as the charset files. (see above)
 
