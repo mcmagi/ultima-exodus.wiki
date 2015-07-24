@@ -4,10 +4,10 @@ Welcome to the Exodus Project wiki!
 
 This Wiki is intended to store technical documentation about the early Ultima games as well as Exodus Upgrades.
 
-[Build Environment]
-[U2 Technical Info]
-[U3 Technical Info]
-[U5 Technical Info]
+* [[Build Environment]]
+* [[U2 Technical Info]]
+* [[U3 Technical Info]]
+* [[U5 Technical Info]]
 
 ## Wiki features
 
