@@ -1,6 +1,13 @@
 # Welcome
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Welcome to the Exodus Project wiki!
+
+This Wiki is intended to store technical documentation about the early Ultima games as well as Exodus Upgrades.
+
+[Build Environment]
+[U2 Technical Info]
+[U3 Technical Info]
+[U5 Technical Info]
 
 ## Wiki features
 
