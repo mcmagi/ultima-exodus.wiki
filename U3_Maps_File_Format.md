@@ -16,10 +16,10 @@ There are thirteen files that are used to construct maps in the game:
 
 Which are composed of the following sections:
 
-0x0000-0x0FFF - map data
-0x1000-0x100F - talk index table
-0x1010-0x110D - talk data
-0x110E-0x1227 - ????
+    0x0000-0x0FFF - map data
+    0x1000-0x100F - talk index table
+    0x1010-0x110D - talk data
+    0x110E-0x1227 - ????
 
 Map Data
 ========
