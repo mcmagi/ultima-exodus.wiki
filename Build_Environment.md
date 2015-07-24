@@ -11,8 +11,8 @@ The asm files are assembled using [Flat Assembler](http://www.flatassembler.net/
 For C source code the Exodus Project supports two architectures: the DOS/i386 architecture and the local machine (aka the build environment).  DOS/i386 is the intended execution environment for the upgrades and is therefore the primary architecture of the project.  However binaries for the local architecture are also built for several reasons:
 
 1. some of the programs may only be intended for developers (and will not be packaged with the release)
-*  it makes the programs a little easier to test
-*  some of these compiled programs are actually used by the build process (e.g. the binpatch tools)
+2. it makes the programs a little easier to test
+3. some of these compiled programs are actually used by the build process (e.g. the binpatch tools)
 
 In order to build both architectures, the project employs two compilers for C source code:
 
