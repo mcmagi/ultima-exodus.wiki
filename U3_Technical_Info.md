@@ -4,7 +4,7 @@ This is where technical information concerning Ultima 3 will be added.
 
 ## File Formats
 
-* [[U3 PARTY.ULT File Format]]
+* [[U3 Party File Format]]
 * [[U3 Shapes File Format]]
 * [[U3 Maps File Format]]
 * [[U3 Dungeon Maps File Format]]
