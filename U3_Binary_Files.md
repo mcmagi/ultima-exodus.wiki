@@ -53,11 +53,11 @@ The driver files are loaded as needed by the ULTIMA3.COM launcher.  The modified
 
 When the game is ready to invoke a driver it does so by making a far call into the memory address of the function within the driver.  Since the offset can change as we update the driver, we begin the driver with a series of jmp's into the actual function.  For example, the start of VGA.DRV looks like:
 
-   cs:0000 E9E809   JMP 09EB
-   cs:0003 E9EE09   JMP 09F4
-   cs:0006 E9F409   JMP 09FD
-   cs:0009 E9FA09   JMP 0A06
-   ...
+    cs:0000 E9E809   JMP 09EB
+    cs:0003 E9EE09   JMP 09F4
+    cs:0006 E9F409   JMP 09FD
+    cs:0009 E9FA09   JMP 0A06
+    ...
 
 Note that each jmp instruction is 3 bytes long.  This means that when we want to make a far call into the driver we calculate the offset as the function number (numbered 0 to n-1) multiplied by 3.  So for the third function, we'd call offset = 2*3 = 0006.
 
