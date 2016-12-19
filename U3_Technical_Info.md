@@ -20,3 +20,7 @@ This is where technical information concerning Ultima 3 will be added.
 * [[EGA]]
 * [[CGA Composite]]
 * [[VGA]]
+
+## Sound Effects
+
+* [[Timed Sound Effects]]
