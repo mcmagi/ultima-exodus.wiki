@@ -4,7 +4,10 @@ The PARTY.ULT file stores player data for all members of the currently active pa
 
 ## Header
 
-TBD
+* 0x00 - map id
+* TBD
+* 0x07 - number of party members
+* TBD
 
 ## Player Section
 
