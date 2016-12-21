@@ -5,8 +5,21 @@ The PARTY.ULT file stores player data for all members of the currently active pa
 ## Header
 
 * 0x00 - map id
-* TBD
+* 0x01 - ?
+* 0x02 - map identifier (always saved as 00)
+    * 00 = sosaria
+    * 01 = dungeon
+    * 02 = town
+    * 03 = castle
+    * 04 = shrine
+    * 11 = gem (u3up only)
+    * 80 = combat
+    * f0 = shopping (u3up only)
+    * ff = ambrosia
+* 0x03-0x06 - number of moves (32-bit int)
 * 0x07 - number of party members
+* 0x08 - player x coordinate on overworld map
+* 0x09 - player y coordinate on overworld map
 * TBD
 
 ## Player Section
