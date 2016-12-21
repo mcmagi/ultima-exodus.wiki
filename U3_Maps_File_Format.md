@@ -19,7 +19,11 @@ Which are composed of the following sections:
     0x0000-0x0FFF - map data
     0x1000-0x100F - talk index table
     0x1010-0x110D - talk data
-    0x110E-0x1227 - ????
+    0x110E-0x117F - ????
+    0x1180-0x11DF - NPC data
+    0x11E0-0x121F - ????
+    0x1220-0x1223 - whirlpool coordinates (sosaria.ult only)
+    0x1224-0x1227 - moon state (sosaria.ult only)
 
 Map Data
 ========
@@ -51,7 +55,31 @@ This is a 253 byte section that contains all the message strings (talk data) use
 Note that in SOSARIA.ULT this section is empty (all zeroes).
 
 
-Unknown
-=======
+NPC Data
+========
 
-I do not currently know what lies in the 282 byte section beyond the talk data.  I suspect it may have something to do with the types and locations of npc's and monsters on that map.
+This is a 96 byte section that describes the type of location of each NPC on the map.  There can be a maximum of 32 NPCs on each map.  The section is broken down into 3 sub-sections of 32 bytes in length:
+
+* 0x1180 = 32 entries with the tile index "under" the NPC
+* 0x11A0 = 32 entries for x coordinates
+* 0x11C0 = 32 entries for y coordinates
+
+Whirlpool Location
+==================
+
+Only applies to SOSARIA.ULT.  Not used in other map files.
+
+* 0x1220 = x coordinate
+* 0x1221 = y coordinate
+* 0x1222 = 0x0c (?)
+* 0x1223 = 0x04 (?)
+
+Moon State
+==========
+
+Only applies to SOSARIA.ULT.  Not used in other map files.
+
+* 0x1224 = trammel state (00-07)
+* 0x1225 = felucca state (00-07)
+* 0x1226 = trammel next phase counter (00-0c)
+* 0x1227 = felucca next phase counter (00-04)
