@@ -4,7 +4,11 @@ The PARTY.ULT file stores player data for all members of the currently active pa
 
 ## Header
 
-* 0x00 - map id
+* 0x00 - party icon tile index
+    * 0a = horse
+    * 0b = ship
+    * 0c = whirlpool
+    * 3f = avatar
 * 0x01 - ?
 * 0x02 - map identifier (always saved as 00)
     * 00 = sosaria
