@@ -24,11 +24,18 @@ The PARTY.ULT file stores player data for all members of the currently active pa
 * 0x07 - number of party members
 * 0x08 - player x coordinate on overworld map
 * 0x09 - player y coordinate on overworld map
-* TBD
+* 0x0a-0x11 - ?
 
 ## Player Section
 
-Fields annotated with {BCD} indicate the value is a binary coded decimal.
+There are four 64-byte player sections at the following addresses:
+
+* 0x0012-0x0051 - player 1
+* 0x0052-0x0091 - player 2
+* 0x0092-0x00D1 - player 3
+* 0x00D2-0x0111 - player 4
+
+The individual player sections are structured as follows.  Note that fields annotated with {BCD} indicate the value is a binary coded decimal.
 
 * 0x00-0x09 - party member name (10 characters)
 * 0x10-0x0d - ?
