@@ -24,7 +24,11 @@ The PARTY.ULT file stores player data for all members of the currently active pa
 * 0x07 - number of party members
 * 0x08 - player x coordinate on overworld map
 * 0x09 - player y coordinate on overworld map
-* 0x0a-0x11 - ?
+* 0x0a - player 1 - roster member number
+* 0x0b - player 2 - roster member number
+* 0x0c - player 3 - roster member number
+* 0x0d - player 4 - roster member number
+* 0x0e-0x11 - ? (always 0xff, status?)
 
 ## Player Section
 
