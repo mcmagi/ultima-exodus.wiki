@@ -4,6 +4,8 @@ The PARTY.ULT file stores player data for all members of the currently active pa
 
 ## Header
 
+The 18 byte header describes high-level information about the party's state including party size and world position.
+
 * 0x00 - party icon tile index
     * 0a = horse
     * 0b = ship
@@ -21,14 +23,17 @@ The PARTY.ULT file stores player data for all members of the currently active pa
     * f0 = shopping (u3up only)
     * ff = ambrosia
 * 0x03-0x06 - number of moves (32-bit int)
-* 0x07 - number of party members
-* 0x08 - player x coordinate on overworld map
-* 0x09 - player y coordinate on overworld map
+* 0x07 - party size
+* 0x08 - x coordinate on overworld map
+* 0x09 - y coordinate on overworld map
 * 0x0a - player 1 - roster member number
 * 0x0b - player 2 - roster member number
 * 0x0c - player 3 - roster member number
 * 0x0d - player 4 - roster member number
-* 0x0e-0x11 - ? (always 0xff, status?)
+* 0x0e - player 1 status (00 = dead, ff = alive)
+* 0x0f - player 2 status (00 = dead, ff = alive)
+* 0x10 - player 3 status (00 = dead, ff = alive)
+* 0x11 - player 4 status (00 = dead, ff = alive)
 
 ## Player Section
 
