@@ -47,7 +47,7 @@ There are four 64-byte player sections at the following addresses:
 The individual player sections are structured as follows.  Note that fields annotated with {BCD} indicate the value is a binary coded decimal.
 
 * 0x00-0x09 - party member name (10 characters)
-* 0x10-0x0d - ?
+* 0x0a-0x0d - ?
 * 0x0e - mark/card flags
     * bit 7 - Mark of Kings
     * bit 6 - Mark of Snake
@@ -104,4 +104,9 @@ The individual player sections are structured as follows.  Note that fields anno
 
 # Execution Info
 
-The PARTY.ULT file is loaded to memory address DS:0x14ba as EXODUS.BIN is executing.
+The PARTY.ULT file is loaded to the following memory addresses depending on which binary is currently executing:
+
+Binary|Memory Address
+------|--------------
+BOOTUP.BIN|DS:0x01bc
+EXODUS.BIN|DS:0x14ba
