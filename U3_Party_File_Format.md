@@ -59,14 +59,36 @@ The individual player sections are structured as follows.  Note that fields anno
     * bit 0 - Card of Moons
 * 0x0f - torches
 * 0x10 - in party flag (00=false/FF=true)
-* 0x11 - status (check values)
+* 0x11 - status
+    * G - Good
+    * P - Poisoned
+    * D - Deceased
 * 0x12 - strength
 * 0x13 - dexterity
 * 0x14 - intelligence
 * 0x15 - wisdom
-* 0x16 - race (check values)
-* 0x17 - class (check values)
-* 0x18 - gender (check values)
+* 0x16 - race
+    * H - Human
+    * D - Dwarf
+    * E - Elf
+    * F - Fuzzy
+    * B - Bobbit
+* 0x17 - class
+    * F - Fighter
+    * P - Paladin
+    * C - Cleric
+    * D - Druid
+    * W - Wizard
+    * L - Lark
+    * B - Barbarian
+    * T - Thief
+    * R - Ranger
+    * I - Illusionist
+    * A - Alchemist
+* 0x18 - gender
+    * M - Male
+    * F - Female
+    * O - Other
 * 0x19 - mana
 * 0x1a - health (word)
 * 0x1c - max health (word)
