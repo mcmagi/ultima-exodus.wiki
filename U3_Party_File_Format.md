@@ -44,7 +44,7 @@ There are four 64-byte player sections at the following addresses:
 * 0x0092-0x00D1 - player 3
 * 0x00D2-0x0111 - player 4
 
-The individual player sections are structured as follows.  Note that fields annotated with {BCD} indicate the value is a binary coded decimal.
+The individual player sections are structured as follows.  Note that fields annotated with {BCD} indicate the value is a binary coded decimal.  This structure matches exactly the one used in the player sections of the [U3 Roster File Format].
 
 * 0x00-0x09 - party member name (10 characters)
 * 0x0a-0x0d - ?
