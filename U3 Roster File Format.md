@@ -27,7 +27,7 @@ There are twenty 64-byte player sections at the following addresses:
 * 0x0480-0x04BF - player 19
 * 0x04C0-0x04FF - player 20
 
-The individual player sections are structured as follows.  Note that fields annotated with {BCD} indicate the value is a binary coded decimal.  This structure matches exactly the one used in the player sections of the [U3 Part File Format].
+The individual player sections are structured as follows.  Note that fields annotated with {BCD} indicate the value is a binary coded decimal.  This structure matches exactly the one used in the player sections of the [[U3 Party File Format]].
 
 * 0x00-0x09 - party member name (10 characters)
 * 0x0a-0x0d - ?
@@ -110,3 +110,7 @@ The individual player sections are structured as follows.  Note that fields anno
 # Execution Info
 
 The ROSTER.ULT file is loaded to memory addresses 0x0c5c in BOOTUP.BIN.  It is not used in EXODUS.BIN.
+
+# See Also
+
+* [[U3 Technical Info]]
